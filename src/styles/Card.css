@@ -1,0 +1,32 @@
+.todo-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    margin-bottom: 10px;
+    background-color: #f3f4f6;
+    border-radius: 8px;
+    list-style: none;
+}
+
+.todo-card h3 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 500;
+    color: #333;
+    overflow-wrap: anywhere;
+}
+
+.delete-btn {
+    background-color: #ef4444;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.delete-btn:hover {
+    background-color: #dc2626;
+}
